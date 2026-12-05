@@ -1,0 +1,17 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Oracle VPS Backup</title>
+</head>
+<body>
+    <h1>Oracle VPS Backup</h1>
+    <p>A personal backup application using Restic
+    and Rclone to store encrypted backups in Google Drive.</p>
+    <p>This application is intended for private,
+    single-user use.</p>
+    <a href="privacy.html">Privacy Policy</a>
+</body>
+</html>
+
